@@ -1,7 +1,7 @@
 # pingdrop downloads
 
-The `pingdrop` command for macOS, Linux and Windows, and the desktop app for
-macOS (Apple silicon) and Windows.
+The `pingdrop` command for macOS, Linux and Windows, the desktop app for
+macOS (Apple silicon) and Windows, and the app for Android.
 
 ## macOS: the desktop app
 
@@ -24,6 +24,15 @@ and run it. The installer is not signed yet, so Windows SmartScreen warns
 first: choose "More info", then "Run anyway". The first time you connect,
 Windows asks once for permission to install the helper that captures the
 traffic. Windows builds from before v0.4.0 no longer work with the servers.
+
+## Android: the app
+
+Download [`pingdrop-android-arm64.apk`](https://github.com/pingdrop/releases/releases/latest/download/pingdrop-android-arm64.apk)
+on the phone and open it. Android asks once to allow installs from the
+browser it was downloaded with. It is for Android 8 and later, on arm64
+phones, which is every phone sold in years. Sign in and press Connect:
+Android asks once to allow the connection, and shows a key at the top of
+the screen while it is up. To update, install the newer file over the app.
 
 ## Install or update the command
 
@@ -83,6 +92,7 @@ The newest build of each kind is always at:
 | Windows, ARM64 | [`pingdrop-windows-arm64.exe`](https://github.com/pingdrop/releases/releases/latest/download/pingdrop-windows-arm64.exe) |
 | macOS, the desktop app (Apple silicon) | [`pingdrop-desktop-darwin-arm64.dmg`](https://github.com/pingdrop/releases/releases/latest/download/pingdrop-desktop-darwin-arm64.dmg) |
 | Windows, the desktop app | [`pingdrop-desktop-windows-amd64-setup.exe`](https://github.com/pingdrop/releases/releases/latest/download/pingdrop-desktop-windows-amd64-setup.exe) |
+| Android, the app (arm64) | [`pingdrop-android-arm64.apk`](https://github.com/pingdrop/releases/releases/latest/download/pingdrop-android-arm64.apk) |
 | Checksums (SHA-256) | [`checksums.txt`](https://github.com/pingdrop/releases/releases/latest/download/checksums.txt) |
 
 A file downloaded in a browser on macOS is blocked from running until you
