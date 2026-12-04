@@ -28,11 +28,14 @@ traffic. Windows builds from before v0.4.0 no longer work with the servers.
 ## Android: the app
 
 Download [`pingdrop-android-arm64.apk`](https://github.com/pingdrop/releases/releases/latest/download/pingdrop-android-arm64.apk)
-on the phone and open it. Android asks once to allow installs from the
-browser it was downloaded with. It is for Android 8 and later, on arm64
-phones, which is every phone sold in years. Sign in and press Connect:
-Android asks once to allow the connection, and shows a key at the top of
-the screen while it is up. To update, install the newer file over the app.
+on the phone and open it. Chrome warns about every app file ("File might be
+harmful"): choose Download anyway. Android asks once to allow installs from
+the browser it was downloaded with, and Play Protect may ask to scan an app
+it has not seen before: let it scan, then choose Install. It is for Android
+8 and later, on arm64 phones, which is every phone sold in years. Sign in
+and press Connect: Android asks once to allow notifications and once to
+allow the connection, and shows a key at the top of the screen while it is
+up. To update, install the newer file over the app.
 
 ## Install or update the command
 
